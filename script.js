@@ -1,6 +1,6 @@
 //your code here!
 
-const list = document.querySelector("ul");
+const list = document.getElementById("infi-list");
 
 let count = 0;
 
@@ -15,6 +15,7 @@ function addListItems(number) {
   }
 }
 
+
 addListItems(10);
 
 window.addEventListener("scroll", function () {
@@ -25,4 +26,3 @@ window.addEventListener("scroll", function () {
     addListItems(2);
   }
 });
-
